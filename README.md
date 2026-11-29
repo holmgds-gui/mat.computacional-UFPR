@@ -7,16 +7,16 @@ Repositório acadêmico da minha graduação em **Bacharelado em Matemática Ind
 <!-- painel:inicio -->
 <!-- Gerado por scripts/painel.py. Não edite à mão. -->
 
-**Hoje:** 28/11/2026 (sábado) · semestre 2026-2 · 2º período
+**Hoje:** 29/11/2026 (domingo) · semestre 2026-2 · 2º período
 
 
 ### ⏳ Próximos 30 dias
 
 | Quando | O quê | Situação |
 |---|---|---|
-| 05/12 | Último dia letivo do 2º semestre | em 7 dias |
-| 07/12–11/12 | Exames finais do 2º semestre | em 9 dias |
-| 07/12–12/02 | Período especial do 2º semestre | em 9 dias |
+| 05/12 | Último dia letivo do 2º semestre | em 6 dias |
+| 07/12–11/12 | Exames finais do 2º semestre | em 8 dias |
+| 07/12–12/02 | Período especial do 2º semestre | em 8 dias |
 
 ### 📊 Integralização
 
@@ -40,7 +40,7 @@ Repositório acadêmico da minha graduação em **Bacharelado em Matemática Ind
 - 19/11 · [Música erudita une Coro da UFPR e Camerata UTFPR no Campus Botânico e no Memorial de Curitiba](https://ufpr.br/musica-erudita-une-coro-da-ufpr-e-camerata-utfpr-no-campus-botanico-e-no-memorial-de-curitiba/) — _Portal UFPR (notícias gerais, extensão, SIEPE)_
 - 19/11 · [Férias da Secretaria da Coordenação – suspensão do atendimento](https://cmat.ufpr.br/ferias-da-secretaria-da-coordenacao-suspensao-do-atendimento/) — _Coordenação de Matemática (notícias)_
 
-<sub>Painel atualizado automaticamente em 28/11/2026.</sub>
+<sub>Painel atualizado automaticamente em 29/11/2026.</sub>
 <!-- painel:fim -->
 
 ---
