@@ -7,16 +7,17 @@ Repositório acadêmico da minha graduação em **Bacharelado em Matemática Ind
 <!-- painel:inicio -->
 <!-- Gerado por scripts/painel.py. Não edite à mão. -->
 
-**Hoje:** 29/11/2026 (domingo) · semestre 2026-2 · 2º período
+**Hoje:** 30/11/2026 (segunda) · semestre 2026-2 · 2º período
 
+**Aulas de hoje:** 07:30 TT081 Administração de Empresas · 15:30 TT080 Economia de Engenharia
 
 ### ⏳ Próximos 30 dias
 
 | Quando | O quê | Situação |
 |---|---|---|
-| 05/12 | Último dia letivo do 2º semestre | em 6 dias |
-| 07/12–11/12 | Exames finais do 2º semestre | em 8 dias |
-| 07/12–12/02 | Período especial do 2º semestre | em 8 dias |
+| 05/12 | Último dia letivo do 2º semestre | em 5 dias |
+| 07/12–11/12 | Exames finais do 2º semestre | em 7 dias |
+| 07/12–12/02 | Período especial do 2º semestre | em 7 dias |
 
 ### 📊 Integralização
 
@@ -31,16 +32,16 @@ Repositório acadêmico da minha graduação em **Bacharelado em Matemática Ind
 
 ### 📡 Últimas do radar
 
+- 30/11 · [UFPR publica edital com regras para ingresso de estudantes pelo Aprova Paraná Universidades](https://ufpr.br/ufpr-publica-edital-com-regras-para-ingresso-de-estudantes-pelo-aprova-parana-universidades/) — _Portal UFPR (notícias gerais, extensão, SIEPE)_
+- 30/11 · [Olimpíada Paranaense de Matemática premia 249 estudantes de todo o estado](https://ufpr.br/olimpiada-paranaense-de-matematica-premia-249-estudantes-de-todo-o-estado/) — _Portal UFPR (notícias gerais, extensão, SIEPE)_
+- 30/11 · [Mostra de Extensão e Cultura da UFPR acontece em Paranaguá neste sábado (5)](https://ufpr.br/mostra-de-extensao-e-cultura-da-ufpr-acontece-em-paranagua-neste-sabado-5/) — _Portal UFPR (notícias gerais, extensão, SIEPE)_
+- 30/11 · [UFPR promove programação de música antiga com palestra, ensaio aberto e concerto de Natal](https://ufpr.br/ufpr-promove-programacao-de-musica-antiga-com-palestra-ensaio-aberto-e-concerto-de-natal/) — _Portal UFPR (notícias gerais, extensão, SIEPE)_
+- 30/11 · [Ao longo de dezembro, Prédio Histórico é palco de atrações natalinas](https://ufpr.br/ao-longo-de-dezembro-predio-historico-e-palco-de-atracoes-natalinas/) — _Portal UFPR (notícias gerais, extensão, SIEPE)_
 - 28/11 · [IX Colóquio Internacional de Cinema e História promove debates e exibições de filmes paranaenses](https://ufpr.br/ix-coloquio-internacional-de-cinema-e-historia-promove-debates-e-exibicoes-de-filmes-paranaenses/) — _Portal UFPR (notícias gerais, extensão, SIEPE)_
 - 26/11 · [Página atualizada: ](https://matind.ufpr.br/) — _Coordenação de Matemática Industrial (páginas)_
 - 25/11 · [Cultura digital, inteligência artificial e democracia são temas de seminário do LabCD-UFPR em Curitiba](https://ufpr.br/cultura-digital-inteligencia-artificial-e-democracia-sao-temas-de-seminario-do-labcd-ufpr-em-curitiba/) — _Portal UFPR (notícias gerais, extensão, SIEPE)_
-- 25/11 · [Página mudou: PROPG — editais de IC](https://ufpr.br/propg/ict/editais/) — _PROPG — editais de IC_
-- 19/11 · [UFPR abre consulta pública para definir prioridades de abertura de bases de dados](https://ufpr.br/ufpr-abre-consulta-publica-para-definir-prioridades-de-abertura-de-bases-de-dados/) — _Portal UFPR (notícias gerais, extensão, SIEPE)_
-- 19/11 · [UFPR oferece especialização em Inteligência Artificial voltada a professores](https://ufpr.br/ufpr-oferece-especializacao-em-inteligencia-artificial-voltada-a-professores/) — _Portal UFPR (notícias gerais, extensão, SIEPE)_
-- 19/11 · [Música erudita une Coro da UFPR e Camerata UTFPR no Campus Botânico e no Memorial de Curitiba](https://ufpr.br/musica-erudita-une-coro-da-ufpr-e-camerata-utfpr-no-campus-botanico-e-no-memorial-de-curitiba/) — _Portal UFPR (notícias gerais, extensão, SIEPE)_
-- 19/11 · [Férias da Secretaria da Coordenação – suspensão do atendimento](https://cmat.ufpr.br/ferias-da-secretaria-da-coordenacao-suspensao-do-atendimento/) — _Coordenação de Matemática (notícias)_
 
-<sub>Painel atualizado automaticamente em 29/11/2026.</sub>
+<sub>Painel atualizado automaticamente em 30/11/2026.</sub>
 <!-- painel:fim -->
 
 ---
