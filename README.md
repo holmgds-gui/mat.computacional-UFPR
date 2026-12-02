@@ -7,17 +7,17 @@ Repositório acadêmico da minha graduação em **Bacharelado em Matemática Ind
 <!-- painel:inicio -->
 <!-- Gerado por scripts/painel.py. Não edite à mão. -->
 
-**Hoje:** 30/11/2026 (segunda) · semestre 2026-2 · 2º período
+**Hoje:** 02/12/2026 (quarta) · semestre 2026-2 · 2º período
 
-**Aulas de hoje:** 07:30 TT081 Administração de Empresas · 15:30 TT080 Economia de Engenharia
+**Aulas de hoje:** 07:30 TT081 Administração de Empresas · 13:30 CI1164 Introdução à Computação Científica · 15:30 TT080 Economia de Engenharia
 
 ### ⏳ Próximos 30 dias
 
 | Quando | O quê | Situação |
 |---|---|---|
-| 05/12 | Último dia letivo do 2º semestre | em 5 dias |
-| 07/12–11/12 | Exames finais do 2º semestre | em 7 dias |
-| 07/12–12/02 | Período especial do 2º semestre | em 7 dias |
+| 05/12 | Último dia letivo do 2º semestre | em 3 dias |
+| 07/12–11/12 | Exames finais do 2º semestre | em 5 dias |
+| 07/12–12/02 | Período especial do 2º semestre | em 5 dias |
 
 ### 📊 Integralização
 
@@ -41,7 +41,7 @@ Repositório acadêmico da minha graduação em **Bacharelado em Matemática Ind
 - 26/11 · [Página atualizada: ](https://matind.ufpr.br/) — _Coordenação de Matemática Industrial (páginas)_
 - 25/11 · [Cultura digital, inteligência artificial e democracia são temas de seminário do LabCD-UFPR em Curitiba](https://ufpr.br/cultura-digital-inteligencia-artificial-e-democracia-sao-temas-de-seminario-do-labcd-ufpr-em-curitiba/) — _Portal UFPR (notícias gerais, extensão, SIEPE)_
 
-<sub>Painel atualizado automaticamente em 30/11/2026.</sub>
+<sub>Painel atualizado automaticamente em 02/12/2026.</sub>
 <!-- painel:fim -->
 
 ---
